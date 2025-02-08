@@ -7,7 +7,7 @@ This page provides a comprehensive list of commands available in **Truth or Dare
 
 ## General Commands
 
-- **[`advertise](#)** - Send a new Advert to the Official Server.
+- **[`advertise`](#)** - Send a new Advert to the Official Server.
 - **[`help`](#)** - Show a list of commands and helpful information.
 
 ---
@@ -18,7 +18,9 @@ This page provides a comprehensive list of commands available in **Truth or Dare
 - **[`leaderboard server`](#)** - View the top 10 server players!
 - **[`rank`](#)** - View Your Rank and XP!
 
-### Admin Commands
+##### Admin Commands
+
+> ** These commands require the `Administrator` permission to use them
 
 - **[`xp give`](#)** - Give XP to a user.
 - **[`xp take`](#)** - Take XP from a user.
