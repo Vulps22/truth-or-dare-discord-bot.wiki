@@ -16,6 +16,12 @@ Players take turns using `/truth`, `/dare`, or `/random`.
 - **Truth:** The player must answer in text chat. If they are in a voice chat with at least two other players, they may choose to answer verbally.
 - **Dare:** The player must post proof of completion in the truth or dare channel (picture or video). Check server rules on spoiler tags, as they may be required. If two or more players are in a voice chat with them, they may complete the dare in VC instead.
 
+### Giving Custom Truths & Dares
+Players can use `/give truth` or `/give dare` to challenge another player with a custom prompt.
+- The **giver** must wager their own XP as an incentive.
+- If the **targeted player** completes the truth or dare, the wagered XP is transferred from the giver to them.
+- If the truth or dare is failed or skipped, the giver retains their XP, and no XP is transferred.
+
 ### Voting System
 Other participating players can vote on whether the truth/dare was completed successfully:
 - **✅ Done Button:** Marks the response as acceptable.
