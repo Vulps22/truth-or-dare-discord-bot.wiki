@@ -44,4 +44,4 @@ Other participating players can vote on whether the truth/dare was completed suc
 
 ---
 
-For more details on bot commands, visit the [Commands Guide](./commands_page).
+For more details on bot commands, visit the [Commands Guide](./Commands).
