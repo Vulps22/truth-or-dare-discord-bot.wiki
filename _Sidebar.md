@@ -1,13 +1,13 @@
-# 📌 Navigation
+# Navigation
 
-- [🏠 Home](Home)
-- [🎮 How to Play](How_to_Play)
+- [Home](./)
+- [How to Play](./How-to-Play)
 
-## 📜 Commands
+## Commands
 <details>
-  <summary>📂 Commands Overview</summary>
+  <summary> Commands Overview</summary>
 
-- [📖 Overview](Commands)
-- [📢 Advertise Commands](Commands:Advertise)
+- [ Overview](Commands)
+- [ Advertise](./Commands:Advertise)
 
 </details>
