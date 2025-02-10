@@ -19,11 +19,4 @@ A detailed explanation of the command, including how it functions and when it sh
 
 ---
 
-## Known Issues
-*(Automatically pulled from GitHub Issues if possible, otherwise manually updated.)*
-
-- [ ] **Issue Title** - [#IssueNumber](GitHubIssueLink): Brief description of the issue.
-
----
-
 [Back to Commands Guide](./commands_page)
