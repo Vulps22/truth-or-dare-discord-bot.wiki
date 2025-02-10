@@ -43,4 +43,4 @@ If the bot lacks permissions, it will notify the user.
 
 ---
 
-[Back to Commands Guide](./commands_page)
+[Back to Commands Guide](./Commands)
