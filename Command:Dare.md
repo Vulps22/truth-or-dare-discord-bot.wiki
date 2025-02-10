@@ -7,7 +7,7 @@ This command provides users with a **random Dare** from the global pool. Players
 ---
 
 ## Description
-The `/dare` command issues the player with a **random Dare** from the **global pool**. The Dare is user-generated and can be **safe for work (SFW) or not safe for work (NSFW)**, depending on the server settings.
+The `/dare` command issues the player with a **random Dare** from the **global pool**. The Dare is user-generated and will be **not safe for work (NSFW)**.
 
 - Players must **prove completion** of the Dare with an image, video, or other evidence (as per server rules).
 - If playing in **voice chat**, other participants can **confirm completion** instead of requiring proof.
