@@ -1,11 +1,12 @@
 # Navigation
 
-- [Home](./)
+<details>
+<summary>Home</summary>
+- [Overview](./)
 - [How to Play](./How-to-Play)
 
-## Commands
 <details>
-  <summary> Commands Overview</summary>
+<summary>Commands</summary>
 
 - [ Overview](Commands)
 - [ Advertise](./Commands:Advertise)
