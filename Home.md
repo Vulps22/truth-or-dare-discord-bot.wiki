@@ -6,12 +6,6 @@ Welcome to the user guide for the **Truth or Dare Online 18+**! This guide is de
 
 ---
 
-## Table of Contents
-
-1. [Introduction](#introduction)
-
----
-
 ## Introduction
 
 ### What is Truth Or Dare Online 18+?
